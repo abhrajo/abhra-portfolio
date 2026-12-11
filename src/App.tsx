@@ -187,7 +187,7 @@ export function App() {
                   ABOUT ME
                 </div>
                 <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 font-mono text-[11px] font-medium text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300">
-                  IT Analyst · Tata Consultancy Services
+                  Automation Engineer · Tata Consultancy Services
                 </span>
               </div>
 

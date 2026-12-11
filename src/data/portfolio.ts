@@ -214,7 +214,7 @@ export const CORE_PILLARS: PillarItem[] = [
 export const EXPERIENCE: ExperienceItem[] = [
   {
     period: 'Feb 2026 – Present',
-    role: 'IT Analyst',
+    role: 'Automation Engineer',
     company: 'Tata Consultancy Services',
     location: 'Bengaluru, Karnataka, India · Hybrid',
     summary:
